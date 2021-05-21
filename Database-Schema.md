@@ -15,7 +15,7 @@
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
 | image_url                      | text      | not null   |
-| username.id                    | integer   | not null, foreign key     |
+| userId                         | integer   | not null, foreign key     |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
@@ -25,7 +25,7 @@
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
 | image_url                      | text      | not null   |
-| username.id                    | integer   | not null, foreign key     |
+| userId                         | integer   | not null, foreign key     |
 | album_name                     | string    | not null     |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
@@ -36,7 +36,7 @@
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
 | image_url                      | text      | not null   |
-| username.id                    | integer   | not null, foreign key     |
+| userId                         | integer   | not null, foreign key     |
 | textfield                      | text      | not null     |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
