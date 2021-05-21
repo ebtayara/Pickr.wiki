@@ -7,7 +7,7 @@
 | password                       | string    | not null,                 |
 | email                          | string    | not null, unique |
 | created_at                     | datetime  | not null                  |
-| updated-at                     | datetime  | not null                  |
+| updated_at                     | datetime  | not null                  |
 
 ## `photo post`
 
@@ -17,7 +17,7 @@
 | image_url                      | text      | not null   |
 | username.id                    | integer   | not null, foreign key     |
 | created_at                     | datetime  | not null                  |
-| updated-at                     | datetime  | not null                  |
+| updated_at                     | datetime  | not null                  |
 
 ## `albums - collection of photos`
 
@@ -26,9 +26,9 @@
 | id                             | integer   | not null, primary key     |
 | image_url                      | text      | not null   |
 | username.id                    | integer   | not null, foreign key     |
-| albumName                      | string    | not null, foreign key     |
+| album_name                     | string    | not null     |
 | created_at                     | datetime  | not null                  |
-| updated-at                     | datetime  | not null                  |
+| updated_at                     | datetime  | not null                  |
 
 ## `comments - for photos within albums`
 
@@ -39,4 +39,4 @@
 | username.id                    | integer   | not null, foreign key     |
 | textfield                      | text      | not null     |
 | created_at                     | datetime  | not null                  |
-| updated-at                     | datetime  | not null                  |
+| updated_at                     | datetime  | not null                  |
