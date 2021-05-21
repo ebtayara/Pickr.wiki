@@ -24,7 +24,7 @@
 | column name                    | data type | details                   |
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
-| image_url                      | text      | not null   |
+| photoId                        | text      | not null, foreign key     | 
 | userId                         | integer   | not null, foreign key     |
 | album_name                     | string    | not null     |
 | created_at                     | datetime  | not null                  |
@@ -35,7 +35,7 @@
 | column name                    | data type | details                   |
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
-| image_url                      | text      | not null   |
+| photoId                        | text      | not null, foreign key     |
 | userId                         | integer   | not null, foreign key     |
 | textfield                      | text      | not null     |
 | created_at                     | datetime  | not null                  |
