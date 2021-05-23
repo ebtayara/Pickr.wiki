@@ -26,7 +26,7 @@
 | id                             | integer   | not null, primary key     |
 | photoId                        | integer      | not null, foreign key     | 
 | userId                         | integer   | not null, foreign key     |
-| album_name                     | string    | not null     |
+| albumName                      | string    | not null     |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
