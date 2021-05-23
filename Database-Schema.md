@@ -9,7 +9,7 @@
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
-## `photo post`
+## `photos - linked or uploaded`
 
 | column name                    | data type | details                   |
 | ------------------------------ | --------- | ------------------------- |
