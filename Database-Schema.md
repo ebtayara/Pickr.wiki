@@ -4,8 +4,8 @@
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
 | username                       | string    | not null,                 |
-| password                       | string    | not null,                 |
 | email                          | string    | not null, unique |
+| hashedPassword                 | binary string    | not null,                 |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
