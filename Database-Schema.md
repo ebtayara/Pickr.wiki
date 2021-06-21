@@ -24,6 +24,9 @@
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
+##### `associations`
+* Photo.belongsTo(models.User, {foreignKey: 'userId'})
+
 ## `albums - collection of photos`
 
 | column name                    | data type | details                   |
@@ -35,6 +38,9 @@
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
+##### `associations`
+* Album.belongsTo(models.User, {foreignKey: 'userId'})
+
 ## `comments - for photos within albums`
 
 | column name                    | data type | details                   |
@@ -45,3 +51,6 @@
 | textfield                      | text      | not null     |
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
+
+##### `associations`
+* Comment.belongsTo(models.User, {foreignKey: 'userId'})
