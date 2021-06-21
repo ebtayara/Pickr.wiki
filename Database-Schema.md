@@ -9,6 +9,7 @@
 | created_at                     | datetime  | not null                  |
 | updated_at                     | datetime  | not null                  |
 
+# `associations`
 * User.hasMany(models.Photo, {foreignKey: 'userId'})
 * User.hasMany(models.Album, {foreignKey: 'userId'})
 * User.hasMany(models.Comment, {foreignKey: 'userId'})
