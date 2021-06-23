@@ -13,4 +13,4 @@
 
 4. Comments
 - Logged in users can post comments.
-- Logged in users can edit and delete their own comment.
+- Logged in users can edit and delete their comments.
